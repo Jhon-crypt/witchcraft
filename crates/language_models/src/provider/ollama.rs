@@ -762,7 +762,7 @@ impl ConfigurationView {
               .child(self.api_key_editor.clone())
               .child(
                   Label::new(
-                      format!("You can also assign the {API_KEY_ENV_VAR_NAME} environment variable and restart Zed.")
+                      format!("You can also assign the {API_KEY_ENV_VAR_NAME} environment variable and restart Witchcraft.")
                   )
                   .size(LabelSize::Small)
                   .color(Color::Muted),
@@ -988,7 +988,7 @@ mod tests {
 
     #[test]
     fn test_merge_settings_preserves_display_names_for_similar_models() {
-        // Regression test for https://github.com/zed-industries/zed/issues/43646
+        // Regression test for https://github.com/Jhon-crypt/witchcraft/issues/43646
         // When multiple models share the same base name (e.g., qwen2.5-coder:1.5b and qwen2.5-coder:3b),
         // each model should get its own display_name from settings, not a random one.
 

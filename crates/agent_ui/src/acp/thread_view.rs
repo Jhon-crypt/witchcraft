@@ -1781,7 +1781,7 @@ impl AcpThreadView {
                         this,
                         AuthRequired {
                             description: Some(
-                                "GOOGLE_API_KEY must be set in the environment to use Vertex AI authentication for Gemini CLI. Please export it and restart Zed."
+                                "GOOGLE_API_KEY must be set in the environment to use Vertex AI authentication for Gemini CLI. Please export it and restart Witchcraft."
                                     .to_owned(),
                             ),
                             provider_id: None,
@@ -6076,7 +6076,7 @@ impl AcpThreadView {
 
     fn render_payment_required_error(&self, cx: &mut Context<Self>) -> Callout {
         const ERROR_MESSAGE: &str =
-            "You reached your free usage limit. Upgrade to Zed Pro for more prompts.";
+            "You reached your free usage limit. Upgrade to Witchcraft Pro for more prompts.";
 
         Callout::new()
             .severity(Severity::Error)
@@ -6121,7 +6121,7 @@ impl AcpThreadView {
                 "Upgrade to usage-based billing for more prompts."
             }
             cloud_llm_client::Plan::V1(PlanV1::ZedProTrial)
-            | cloud_llm_client::Plan::V1(PlanV1::ZedFree) => "Upgrade to Zed Pro for more prompts.",
+            | cloud_llm_client::Plan::V1(PlanV1::ZedFree) => "Upgrade to Witchcraft Pro for more prompts.",
             cloud_llm_client::Plan::V2(_) => "",
         };
 

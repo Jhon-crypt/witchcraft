@@ -502,7 +502,7 @@ impl PickerDelegate for ThemeSelectorDelegate {
                         .icon_size(IconSize::Small)
                         .icon_color(Color::Muted)
                         .on_click(cx.listener(|_, _, _, cx| {
-                            cx.open_url("https://zed.dev/docs/themes");
+                            cx.open_url("https://witchcraft.insanelabs.org/themes");
                         })),
                 )
                 .child(

@@ -444,7 +444,7 @@ impl Render for ConfigurationView {
                 )
                 .child(
                     Label::new(
-                        format!("You can also assign the {env_var_name} environment variable and restart Zed."),
+                        format!("You can also assign the {env_var_name} environment variable and restart Witchcraft."),
                     )
                     .size(LabelSize::Small).color(Color::Muted),
                 )

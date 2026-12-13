@@ -60,7 +60,7 @@ actions!(
 
 const COPILOT_SETTINGS_PATH: &str = "/settings/copilot";
 const COPILOT_SETTINGS_URL: &str = concat!("https://github.com", "/settings/copilot");
-const PRIVACY_DOCS: &str = "https://zed.dev/docs/ai/privacy-and-security";
+const PRIVACY_DOCS: &str = "https://witchcraft.insanelabs.org/ai/privacy-and-security";
 
 struct CopilotErrorToast;
 
@@ -1048,7 +1048,7 @@ impl EditPredictionButton {
                         },
                         |_window, cx| cx.open_url(&zed_urls::account_url(cx)),
                     )
-                    .entry("Upgrade to Zed Pro or contact us.", None, |_window, cx| {
+                    .entry("Upgrade to Witchcraft Pro or contact us.", None, |_window, cx| {
                         cx.open_url(&zed_urls::account_url(cx))
                     })
                     .separator();

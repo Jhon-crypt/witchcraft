@@ -5,7 +5,7 @@ name = "witchcraft"
 version = "0.219.0"
 publish.workspace = true
 license = "GPL-3.0-or-later"
-authors = ["Zed Team <hi@zed.dev>"]
+authors = ["Witchcraft <noreply@witchcraft.insanelabs.org>"]
 
 [lints]
 workspace = true

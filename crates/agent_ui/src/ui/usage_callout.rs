@@ -47,7 +47,7 @@ impl RenderOnce for UsageCallout {
                 ),
                 Plan::V1(PlanV1::ZedProTrial) | Plan::V2(PlanV2::ZedProTrial) => (
                     "Out of trial prompts",
-                    "Upgrade to Zed Pro to continue, or switch to API key.".to_string(),
+                    "Upgrade to Witchcraft Pro to continue, or switch to API key.".to_string(),
                     "Upgrade",
                     zed_urls::account_url(cx),
                 ),
@@ -142,7 +142,7 @@ impl Component for UsageCallout {
         );
 
         let trial_examples = example_group_with_title(
-            "Zed Pro Trial",
+            "Witchcraft Pro Trial",
             vec![
                 single_example(
                     "Approaching limit (90%)",
@@ -170,7 +170,7 @@ impl Component for UsageCallout {
         );
 
         let pro_examples = example_group_with_title(
-            "Zed Pro",
+            "Witchcraft Pro",
             vec![
                 single_example(
                     "Limit reached (100%)",

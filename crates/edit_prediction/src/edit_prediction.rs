@@ -1836,7 +1836,7 @@ impl EditPredictionStore {
                             move |cx| {
                                 cx.new(|cx| {
                                     ErrorMessagePrompt::new(error_message.clone(), cx)
-                                        .with_link_button("Update Zed", "https://zed.dev/releases")
+                                        .with_link_button("Update Zed", "https://witchcraft.insanelabs.org/releases")
                                 })
                             },
                         );

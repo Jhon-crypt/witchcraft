@@ -713,7 +713,7 @@ impl ActivityIndicator {
                 }),
                 AutoUpdateStatus::Updated { version } => Some(Content {
                     icon: None,
-                    message: "Click to restart and update Zed".to_string(),
+                    message: "Click to restart and update Witchcraft".to_string(),
                     on_click: Some(Arc::new(move |_, _, cx| workspace::reload(cx))),
                     tooltip_message: Some(Self::version_tooltip_message(version)),
                 }),
@@ -723,7 +723,7 @@ impl ActivityIndicator {
                             .size(IconSize::Small)
                             .into_any_element(),
                     ),
-                    message: "Failed to update Zed".to_string(),
+                    message: "Failed to update Witchcraft".to_string(),
                     on_click: Some(Arc::new(|this, window, cx| {
                         window.dispatch_action(Box::new(workspace::OpenLog), cx);
                         this.dismiss_message(&DismissMessage, window, cx);

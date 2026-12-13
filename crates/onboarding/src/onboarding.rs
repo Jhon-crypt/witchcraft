@@ -51,7 +51,7 @@ pub struct ImportCursorSettings {
 }
 
 pub const FIRST_OPEN: &str = "first_open";
-pub const DOCS_URL: &str = "https://zed.dev/docs/";
+pub const DOCS_URL: &str = "https://witchcraft.insanelabs.org/";
 
 actions!(
     onboarding,

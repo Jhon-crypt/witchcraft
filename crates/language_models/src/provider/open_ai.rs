@@ -793,7 +793,7 @@ impl Render for ConfigurationView {
                 .child(self.api_key_editor.clone())
                 .child(
                     Label::new(format!(
-                        "You can also assign the {API_KEY_ENV_VAR_NAME} environment variable and restart Zed."
+                        "You can also assign the {API_KEY_ENV_VAR_NAME} environment variable and restart Witchcraft."
                     ))
                     .size(LabelSize::Small)
                     .color(Color::Muted),
@@ -840,7 +840,7 @@ impl Render for ConfigurationView {
                     .icon_size(IconSize::Small)
                     .icon_color(Color::Muted)
                     .on_click(move |_, _window, cx| {
-                        cx.open_url("https://zed.dev/docs/ai/llm-providers#openai-api-compatible")
+                        cx.open_url("https://witchcraft.insanelabs.org/ai/llm-providers#openai-api-compatible")
                     }),
             );
 
